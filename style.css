@@ -1,47 +1,141 @@
+/* Estilos Globales */
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f5f5f5;
-  margin: 40px;
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
-h1 {
-  color: #333;
-  text-align: center;
+header h1 {
+    color: #4a4e69;
+    margin-bottom: 30px;
 }
 
-form {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 20px;
+main {
+    width: 100%;
+    max-width: 600px;
 }
 
-input {
-  padding: 10px;
-  width: 60%;
-  border: 1px solid #ccc;
-  border-radius: 4px;
+/* Estilos del Formulario */
+#nota-form {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
 }
 
-button {
-  padding: 10px;
-  margin-left: 10px;
-  background-color: #4CAF50;
-  color: white;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
+#nota-input {
+    width: 100%;
+    min-height: 80px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+    font-size: 16px;
 }
 
-ul {
-  list-style: none;
-  padding: 0;
+#nota-form button {
+    background-color: #5a189a; /* Púrpura */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
 }
 
-li {
-  background-color: white;
-  padding: 10px;
-  margin: 5px auto;
-  width: 60%;
-  border-radius: 4px;
-  border: 1px solid #ddd;
+#nota-form button:hover {
+    background-color: #430d7b;
+}
+
+/* Estilos de la Lista de Notas */
+#lista-notas {
+    list-style: none; /* Quita los puntos de la lista */
+    padding: 0;
+}
+
+#lista-notas li {
+    background-color: #ffda79; /* Amarillo pastel para simular una nota */
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #ffc312; /* Borde izquierdo de color más fuerte */
+    word-wrap: break-word; /* Asegura que el texto largo se ajuste */
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+/* ... (Mantener los Estilos Globales, Formulario y Lista de Notas anteriores) ... */
+
+/* Estilos de la Lista de Notas (Añadimos contenedores de botones) */
+#lista-notas li {
+    background-color: #ffda79;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #ffc312;
+    word-wrap: break-word;
+    font-size: 16px;
+    line-height: 1.4;
+    
+    /* Para posicionar los botones */
+    display: flex; 
+    justify-content: space-between; /* Espacio entre el texto y los botones */
+    align-items: flex-start;
+}
+
+.nota-contenido {
+    flex-grow: 1; /* Permite que el contenido tome el espacio restante */
+    min-height: 20px; /* Asegura un tamaño mínimo */
+}
+
+.nota-acciones button {
+    margin-left: 8px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.boton-editar {
+    background-color: #5d9cec; /* Azul para editar */
+    color: white;
+}
+
+.boton-editar:hover {
+    background-color: #3b82f6;
+}
+
+.boton-eliminar {
+    background-color: #e57373; /* Rojo para eliminar */
+    color: white;
+}
+
+.boton-eliminar:hover {
+    background-color: #ef5350;
+}
+
+/* Estilos para el modo de edición (cuando la nota es un textarea) */
+.nota-contenido textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 8px;
+    border: 1px solid #ffc312;
+    border-radius: 4px;
+    resize: vertical;
+    font-size: 16px;
+    box-sizing: border-box; /* Incluye padding/border en el width */
 }
